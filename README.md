@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!-- ============================================================================ -->
 <!-- 1. ANIMATED HERO BANNER                                                      -->
 <!-- ============================================================================ -->
@@ -230,3 +231,21 @@ focus:
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:00FF9C,70:064E3B,100:050505&height=120&section=footer" width="100%" alt="Footer Banner" />
 </div>
+=======
+## Hi there 👋
+
+<!--
+**sanjaynatarajan03-dev/sanjaynatarajan03-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+>>>>>>> e143cd92577f46664fb709fa1b3f556faa09d12f
