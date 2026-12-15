@@ -24,11 +24,8 @@
     <a href="https://github.com/sanjaynatarajan03-dev">
       <img src="https://img.shields.io/badge/GitHub-sanjaynatarajan03--dev-050505?style=for-the-badge&logo=github&logoColor=00FF9C&labelColor=101010" alt="GitHub" />
     </a>
-    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+    <a href="https://www.linkedin.com/in/sanjay-natarajan-b21a503aa/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-050505?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=101010" alt="LinkedIn" />
-    </a>
-    <a href="mailto:YOUR_EMAIL@example.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-050505?style=for-the-badge&logo=gmail&logoColor=00FF9C&labelColor=101010" alt="Email" />
     </a>
   </p>
 </div>
@@ -101,13 +98,13 @@ focus:
         <img src="https://img.shields.io/badge/STATUS-FEATURED-00FF9C?style=flat-square&labelColor=050505" alt="Featured" />
       </p>
       <p>
-        <em>[Placeholder: Add a concise description of Elevate based on your repository.]</em>
+        Student productivity and lifestyle management application built with React Native, Expo, and Supabase.
       </p>
       <p>
-        <strong>Stack:</strong> <code>[Add Verified Tech Stack]</code>
+        <strong>Stack:</strong> <code>React Native</code> • <code>Expo</code> • <code>Supabase</code> • <code>TypeScript</code> • <code>PLpgSQL</code> • <code>JavaScript</code>
       </p>
       <p>
-        <a href="https://github.com/sanjaynatarajan03-dev/ELEVATE_REPO_NAME">
+        <a href="https://github.com/sanjaynatarajan03-dev/Elevate">
           <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00FF9C" alt="Elevate Repo" />
         </a>
       </p>
@@ -118,35 +115,14 @@ focus:
         <img src="https://img.shields.io/badge/STATUS-FEATURED-00FF9C?style=flat-square&labelColor=050505" alt="Featured" />
       </p>
       <p>
-        <em>[Placeholder: Add a concise description of the Election Campaign Website based on your repository.]</em>
+        Web application built for an election campaign.
       </p>
       <p>
-        <strong>Stack:</strong> <code>[Add Verified Tech Stack]</code>
+        <strong>Stack:</strong> <code>JavaScript</code> • <code>HTML</code> • <code>CSS</code>
       </p>
       <p>
-        <a href="https://github.com/sanjaynatarajan03-dev/ELECTION_CAMPAIGN_REPO_NAME">
+        <a href="https://github.com/sanjaynatarajan03-dev/Election_campaign_website">
           <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Election Campaign Repo" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>03 // LOOPWISE</h3>
-      <p>
-        <img src="https://img.shields.io/badge/STATUS-FEATURED-00FF9C?style=flat-square&labelColor=050505" alt="Featured" />
-        <img src="https://img.shields.io/badge/CONCEPT-TRACK_%E2%86%92_REDUCE_%E2%86%92_REUSE-00E5FF?style=flat-square&labelColor=050505" alt="Track Reduce Reuse" />
-      </p>
-      <p>
-        A campus waste tracking and reduction platform built around the core lifecycle of <strong>TRACK → REDUCE → REUSE</strong>.
-        <em>[Placeholder: Add implementation details from your repository.]</em>
-      </p>
-      <p>
-        <strong>Stack:</strong> <code>[Add Verified Tech Stack]</code>
-      </p>
-      <p>
-        <a href="https://github.com/sanjaynatarajan03-dev/LOOPWISE_REPO_NAME">
-          <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00FF9C" alt="LoopWise Repo" />
         </a>
       </p>
     </td>
@@ -161,19 +137,19 @@ focus:
 <table>
   <tr>
     <td width="100%" valign="top">
-      <h3>04 // SHOP FLOW</h3>
+      <h3>03 // SHOP FLOW</h3>
       <p>
         <img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-00E5FF?style=flat-square&labelColor=050505" alt="In Progress" />
         <img src="https://img.shields.io/badge/PHASE-ACTIVE_DEVELOPMENT-064E3B?style=flat-square&labelColor=050505" alt="Active Development" />
       </p>
       <p>
-        <em>[Placeholder: Add verified description and modules currently under development for Shop Flow.]</em>
+        A zero-budget, adaptive retail management PWA for small businesses.
       </p>
       <p>
-        <strong>Stack:</strong> <code>[Add Verified Tech Stack]</code>
+        <strong>Stack:</strong> <code>TypeScript</code> • <code>JavaScript</code> • <code>PLpgSQL</code> • <code>HTML</code> • <code>CSS</code>
       </p>
       <p>
-        <a href="https://github.com/sanjaynatarajan03-dev/SHOP_FLOW_REPO_NAME">
+        <a href="https://github.com/sanjaynatarajan03-dev/ShopFlow">
           <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Shop Flow Repo" />
         </a>
       </p>
@@ -231,11 +207,8 @@ focus:
   <a href="https://github.com/sanjaynatarajan03-dev">
     <img src="https://img.shields.io/badge/GitHub-sanjaynatarajan03--dev-050505?style=for-the-badge&logo=github&logoColor=00FF9C&labelColor=101010" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-YOUR_LINKEDIN_USERNAME-050505?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=101010" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-YOUR_EMAIL%40example.com-050505?style=for-the-badge&logo=gmail&logoColor=00FF9C&labelColor=101010" alt="Email" />
+  <a href="https://www.linkedin.com/in/sanjay-natarajan-b21a503aa/">
+    <img src="https://img.shields.io/badge/LinkedIn-sanjay--natarajan-050505?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=101010" alt="LinkedIn" />
   </a>
 </div>
 
