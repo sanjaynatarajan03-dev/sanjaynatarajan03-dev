@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" width="100%" role="img" aria-label="Cyberpunk Terminal Introduction for Sanjay Natarajan">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#064E3B" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF9C" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="cyberGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00FF9C" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="856" height="276" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer background -->
+  <rect x="2" y="2" width="856" height="276" rx="10" fill="#050505" stroke="url(#termBorder)" stroke-width="1.8"/>
+
+  <!-- Subtle grid & scanlines -->
+  <g clip-path="url(#termClip)">
+    <rect x="2" y="2" width="856" height="276" fill="url(#cyberGrid)"/>
+
+    <!-- Animated scan line -->
+    <rect x="2" y="-40" width="856" height="40" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-40;280;-40" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Terminal Title Bar -->
+    <rect x="2" y="2" width="856" height="34" fill="#0B0F0E"/>
+    <line x1="2" y1="36" x2="858" y2="36" stroke="#064E3B" stroke-width="1"/>
+    <circle cx="24" cy="19" r="5.5" fill="#FF5F56"/>
+    <circle cx="44" cy="19" r="5.5" fill="#FFBD2E"/>
+    <circle cx="64" cy="19" r="5.5" fill="#00FF9C"/>
+    <text x="430" y="23" text-anchor="middle" fill="#8A9994" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1">sanjay@cyber-os:~ — bash — 86x28</text>
+    <text x="835" y="23" text-anchor="end" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">SYS:ONLINE</text>
+
+    <!-- Terminal Content -->
+    <g font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+      <!-- Line 1: whoami -->
+      <text x="24" y="68" fill="#00FF9C">$</text>
+      <text x="42" y="68" fill="#00E5FF">whoami</text>
+      <text x="24" y="90" fill="#FFFFFF" font-weight="700" font-size="16">Sanjay Natarajan</text>
+
+      <!-- Line 2: role -->
+      <text x="24" y="122" fill="#00FF9C">$</text>
+      <text x="42" y="122" fill="#00E5FF">role</text>
+      <text x="24" y="144" fill="#D1D5DB">Full-Stack Developer <tspan fill="#00FF9C">|</tspan> CSE Student @ SSN Engineering College</text>
+
+      <!-- Line 3: interests -->
+      <text x="24" y="176" fill="#00FF9C">$</text>
+      <text x="42" y="176" fill="#00E5FF">interests</text>
+      <text x="24" y="198" fill="#D1D5DB">Web Development <tspan fill="#00E5FF">|</tspan> Backend Engineering <tspan fill="#00E5FF">|</tspan> AI <tspan fill="#00E5FF">|</tspan> Data Engineering</text>
+
+      <!-- Line 4: current_status -->
+      <text x="24" y="230" fill="#00FF9C">$</text>
+      <text x="42" y="230" fill="#00E5FF">current_status</text>
+      <text x="24" y="252" fill="#00FF9C" font-weight="600">Learning // Building // Innovating</text>
+
+      <!-- Blinking Cursor -->
+      <rect x="336" y="239" width="9" height="16" fill="#00FF9C">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>

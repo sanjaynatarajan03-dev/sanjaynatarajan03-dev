@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 80" width="100%" role="img" aria-label="03 Shop Flow - In Progress">
+  <defs>
+    <linearGradient id="sfBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#00FF9C"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="78" rx="8" fill="#050505" stroke="url(#sfBorder)" stroke-width="1.6"/>
+  <rect x="1" y="1" width="6" height="78" rx="2" fill="#00E5FF"/>
+  <text x="24" y="29" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">PROJECT // 03 — ACTIVE DEVELOPMENT</text>
+  <text x="24" y="57" fill="#FFFFFF" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">SHOP FLOW</text>
+
+  <!-- IN PROGRESS Pill -->
+  <rect x="708" y="18" width="134" height="26" rx="4" fill="#082F3A" stroke="#00E5FF" stroke-width="1.2"/>
+  <circle cx="724" cy="31" r="4" fill="#00E5FF">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="736" y="35" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">IN PROGRESS</text>
+
+  <!-- Animated build bar -->
+  <rect x="24" y="68" width="818" height="3" rx="1.5" fill="#0B1F1A"/>
+  <rect x="24" y="68" width="180" height="3" rx="1.5" fill="url(#sfBorder)">
+    <animate attributeName="x" values="24;662;24" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

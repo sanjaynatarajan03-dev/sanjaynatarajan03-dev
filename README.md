@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+<a name="top"></a>
+
 <!-- ============================================================================ -->
 <!-- 1. ANIMATED HERO BANNER                                                      -->
 <!-- ============================================================================ -->
@@ -7,36 +8,42 @@
 </div>
 
 <!-- ============================================================================ -->
-<!-- 2. NAME AND ANIMATED INTRODUCTION                                            -->
+<!-- 2. NAME, TYPING ROLE & SOCIAL BADGES                                         -->
 <!-- ============================================================================ -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1000&color=00FF9C&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Computer+Science+Engineering+Student;Backend+Developer;Problem+Solver;Technology+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1000&color=00FF9C&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;Computer+Science+Engineering+Student;Backend+Developer;Problem+Solver;Technology+Enthusiast" alt="Typing SVG - Developer Roles" />
   </a>
 
   <p>
     <code>CSE @ SSN Engineering College</code> • <code>Full-Stack Development</code> • <code>AI &amp; Data Engineering</code>
   </p>
 
-  <!-- ========================================================================== -->
-  <!-- 3. SOCIAL BADGES                                                           -->
-  <!-- ========================================================================== -->
   <p>
     <a href="https://github.com/sanjaynatarajan03-dev">
-      <img src="https://img.shields.io/badge/GitHub-sanjaynatarajan03--dev-050505?style=for-the-badge&logo=github&logoColor=00FF9C&labelColor=101010" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-sanjaynatarajan03--dev-050505?style=for-the-badge&logo=github&logoColor=00FF9C&labelColor=101010" alt="GitHub Profile" />
     </a>
     <a href="https://www.linkedin.com/in/sanjay-natarajan-b21a503aa/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-050505?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=101010" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-050505?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=101010" alt="LinkedIn Profile" />
     </a>
   </p>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00FF9C,100:00E5FF&height=2" width="100%" alt="divider" />
+<!-- ============================================================================ -->
+<!-- 3. ANIMATED CYBERPUNK TERMINAL INTRODUCTION                                  -->
+<!-- ============================================================================ -->
+<div align="center">
+  <img src="./assets/cyber-terminal.svg" width="100%" alt="Animated Cyberpunk Terminal Introduction" />
+</div>
+
+<br />
+<img src="./assets/cyber-divider.svg" width="100%" alt="Neon Divider" />
+<br />
 
 <!-- ============================================================================ -->
 <!-- 4. ABOUT ME                                                                  -->
 <!-- ============================================================================ -->
-## `>_` `./about_me.sh`
+<img src="./assets/header-about.svg" width="100%" alt="./about_me.sh" />
 
 ```bash
 $ whoami
@@ -54,7 +61,7 @@ $ cat core_values.txt
 <!-- ============================================================================ -->
 <!-- 5. CURRENTLY LEARNING / CURRENT FOCUS                                        -->
 <!-- ============================================================================ -->
-## `>_` `./current_focus.sh`
+<img src="./assets/header-focus.svg" width="100%" alt="./current_focus.sh" />
 
 ```yaml
 status: "ACTIVE // LEARNING & BUILDING"
@@ -65,56 +72,58 @@ focus:
   - "Data Structures, Algorithms & Problem Solving"
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00E5FF,100:00FF9C&height=2" width="100%" alt="divider" />
+<br />
+<img src="./assets/cyber-divider.svg" width="100%" alt="Neon Divider" />
+<br />
 
 <!-- ============================================================================ -->
 <!-- 6. TECH STACK                                                                -->
 <!-- ============================================================================ -->
-## `>_` `./tech_stack --list`
+<img src="./assets/header-tech.svg" width="100%" alt="./tech_stack --list" />
 
 <div align="center">
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,py,c,js&theme=dark" alt="Languages" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="Frontend" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs&theme=dark" alt="Backend" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase&theme=dark" alt="Databases" /> |
-| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman&theme=dark" alt="Tools" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,py,c,js&theme=dark" alt="Languages: Java, Python, C, JavaScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="Frontend: HTML, CSS, JavaScript, React, Next.js, Tailwind" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs&theme=dark" alt="Backend: Python, FastAPI, Node.js" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase&theme=dark" alt="Databases: PostgreSQL, MySQL, Redis, Supabase" /> |
+| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman&theme=dark" alt="Tools: Git, GitHub, VS Code, Docker, Postman" /> |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00FF9C,100:00E5FF&height=2" width="100%" alt="divider" />
+<br />
+<img src="./assets/cyber-divider.svg" width="100%" alt="Neon Divider" />
+<br />
 
 <!-- ============================================================================ -->
 <!-- 7. FEATURED PROJECTS                                                         -->
 <!-- ============================================================================ -->
-## `>_` `./featured_projects --status=shipped`
+<img src="./assets/header-projects.svg" width="100%" alt="./featured_projects --status=shipped" />
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 // ELEVATE</h3>
+      <a href="https://github.com/sanjaynatarajan03-dev/Elevate">
+        <img src="./assets/project-elevate.svg" width="100%" alt="01 Elevate - Featured Project" />
+      </a>
       <p>
-        <img src="https://img.shields.io/badge/STATUS-FEATURED-00FF9C?style=flat-square&labelColor=050505" alt="Featured" />
-      </p>
-      <p>
-        Student productivity and lifestyle management application built with React Native, Expo, and Supabase.
+        Student productivity and lifestyle management application.
       </p>
       <p>
         <strong>Stack:</strong> <code>React Native</code> • <code>Expo</code> • <code>Supabase</code> • <code>TypeScript</code> • <code>PLpgSQL</code> • <code>JavaScript</code>
       </p>
       <p>
         <a href="https://github.com/sanjaynatarajan03-dev/Elevate">
-          <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00FF9C" alt="Elevate Repo" />
+          <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00FF9C" alt="Elevate Repository" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 // ELECTION CAMPAIGN WEBSITE</h3>
-      <p>
-        <img src="https://img.shields.io/badge/STATUS-FEATURED-00FF9C?style=flat-square&labelColor=050505" alt="Featured" />
-      </p>
+      <a href="https://github.com/sanjaynatarajan03-dev/Election_campaign_website">
+        <img src="./assets/project-election.svg" width="100%" alt="02 Election Campaign Website - Featured Project" />
+      </a>
       <p>
         Web application built for an election campaign.
       </p>
@@ -123,7 +132,7 @@ focus:
       </p>
       <p>
         <a href="https://github.com/sanjaynatarajan03-dev/Election_campaign_website">
-          <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Election Campaign Repo" />
+          <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Election Campaign Website Repository" />
         </a>
       </p>
     </td>
@@ -133,15 +142,17 @@ focus:
 <!-- ============================================================================ -->
 <!-- 8. CURRENTLY BUILDING – SHOP FLOW                                            -->
 <!-- ============================================================================ -->
-## `>_` `./currently_building --project=shop-flow`
+<img src="./assets/header-building.svg" width="100%" alt="./currently_building --project=shop-flow" />
 
 <table>
   <tr>
     <td width="100%" valign="top">
-      <h3>03 // SHOP FLOW</h3>
+      <a href="https://github.com/sanjaynatarajan03-dev/ShopFlow">
+        <img src="./assets/project-shopflow.svg" width="100%" alt="03 Shop Flow - In Progress" />
+      </a>
       <p>
-        <img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-00E5FF?style=flat-square&labelColor=050505" alt="In Progress" />
-        <img src="https://img.shields.io/badge/PHASE-ACTIVE_DEVELOPMENT-064E3B?style=flat-square&labelColor=050505" alt="Active Development" />
+        <img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-00E5FF?style=flat-square&labelColor=050505" alt="Status: In Progress" />
+        <img src="https://img.shields.io/badge/PHASE-ACTIVE_DEVELOPMENT-064E3B?style=flat-square&labelColor=050505" alt="Phase: Active Development" />
       </p>
       <p>
         A zero-budget, adaptive retail management PWA for small businesses.
@@ -151,19 +162,21 @@ focus:
       </p>
       <p>
         <a href="https://github.com/sanjaynatarajan03-dev/ShopFlow">
-          <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Shop Flow Repo" />
+          <img src="https://img.shields.io/badge/View_Repository-101010?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Shop Flow Repository" />
         </a>
       </p>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00E5FF,100:00FF9C&height=2" width="100%" alt="divider" />
+<br />
+<img src="./assets/cyber-divider.svg" width="100%" alt="Neon Divider" />
+<br />
 
 <!-- ============================================================================ -->
 <!-- 9. GITHUB ANALYTICS                                                          -->
 <!-- ============================================================================ -->
-## `>_` `./analytics --user=sanjaynatarajan03-dev`
+<img src="./assets/header-analytics.svg" width="100%" alt="./github_analytics --user=sanjaynatarajan03-dev" />
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sanjaynatarajan03-dev&show_icons=true&bg_color=050505&title_color=00FF9C&text_color=FFFFFF&icon_color=00E5FF&border_color=064E3B&hide_border=false" height="175" alt="GitHub Stats" />
@@ -182,12 +195,14 @@ focus:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaynatarajan03-dev&bg_color=050505&color=00FF9C&line=00E5FF&point=FFFFFF&area=true&area_color=064E3B&hide_border=false&border_color=064E3B" width="100%" alt="Contribution Activity Graph" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00FF9C,100:00E5FF&height=2" width="100%" alt="divider" />
+<br />
+<img src="./assets/cyber-divider.svg" width="100%" alt="Neon Divider" />
+<br />
 
 <!-- ============================================================================ -->
 <!-- 10. CONTRIBUTION SNAKE                                                       -->
 <!-- ============================================================================ -->
-## `>_` `./contribution_snake.svg`
+<img src="./assets/header-snake.svg" width="100%" alt="./contribution_snake.svg" />
 
 <div align="center">
   <picture>
@@ -197,12 +212,14 @@ focus:
   </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00E5FF,100:00FF9C&height=2" width="100%" alt="divider" />
+<br />
+<img src="./assets/cyber-divider.svg" width="100%" alt="Neon Divider" />
+<br />
 
 <!-- ============================================================================ -->
 <!-- 11. CONNECT WITH ME                                                          -->
 <!-- ============================================================================ -->
-## `>_` `./connect --channels`
+<img src="./assets/header-connect.svg" width="100%" alt="./connect --channels" />
 
 <div align="center">
   <a href="https://github.com/sanjaynatarajan03-dev">
@@ -214,7 +231,7 @@ focus:
 </div>
 
 <!-- ============================================================================ -->
-<!-- 12. PROFILE VISITOR COUNTER                                                  -->
+<!-- 12. PROFILE VISITOR COUNTER & BACK TO TOP                                    -->
 <!-- ============================================================================ -->
 <br />
 <div align="center">
@@ -226,26 +243,9 @@ focus:
 </div>
 
 <!-- ============================================================================ -->
-<!-- 13. FOOTER BANNER                                                            -->
+<!-- 13. ANIMATED CYBERPUNK FOOTER                                                -->
 <!-- ============================================================================ -->
+<br />
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:00FF9C,70:064E3B,100:050505&height=120&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./assets/cyber-footer.svg" width="100%" alt="Building the future, one commit at a time." />
 </div>
-=======
-## Hi there 👋
-
-<!--
-**sanjaynatarajan03-dev/sanjaynatarajan03-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
->>>>>>> e143cd92577f46664fb709fa1b3f556faa09d12f
